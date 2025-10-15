@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tastebite</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            container: {
+                center: true,
+              },
+            extend: {
+              colors: {
+                primary: '#ff642f',
+              },
+              fontFamily:{
+                'playfair':['Playfair-display']
+              }
+            }
+          }
+        }
+      </script>
+</head>
+<body>
+    <header class="py-8 px-4 ">
+        <div class="container flex justify-between items-center max-w-[75rem]">
+            <a href="#"><img src="./assets/logo.svg" alt="Logo"></a>
+            <nav class="flex gap-10 ">
+                <div class="group/dropdown font-semibold flex items-center relative cursor-pointer">
+                    <div class=" flex items-center relative hover:text-primary transition-all">
+                        <p>Home page </p>
+                        <svg class="size-4 mt-1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down"><path d="m6 9 6 6 6-6"/></svg>
+                    </div>
+                    <div class="invisible group-hover/dropdown:visible absolute bg-white flex flex-col  shadow-md top-full min-w-[160px] left-1/2 -translate-x-1/2 rounded-md overflow-hidden opacity-0 group-hover/dropdown:opacity-100 duration-300 translate-y-4 group-hover/dropdown:translate-y-0">
+                        <a href="#" class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500 ">Home V1</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Home V2</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Home V3</a>
+                    </div>
+                </div>
+                <div class="group/dropdown1 font-semibold flex items-center relative cursor-pointer">
+                    <div class=" flex items-center relative hover:text-primary transition-all">
+                        <p>Recipe page </p>
+                        <svg class="size-4 mt-1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down"><path d="m6 9 6 6 6-6"/></svg>
+                    </div>
+                    <div class="invisible group-hover/dropdown1:visible absolute bg-white flex flex-col  shadow-md top-full min-w-[160px] left-1/2 -translate-x-1/2 rounded-md overflow-hidden opacity-0 group-hover/dropdown1:opacity-100 duration-300 translate-y-4 group-hover/dropdown1:translate-y-0">
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Full Width</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Sidebar</a>
+                    </div>
+                </div>
+                <div class="group/dropdown2 font-semibold flex items-center relative cursor-pointer">
+                    <div class=" flex items-center relative hover:text-primary transition-all">
+                        <p>Pages </p>
+                        <svg class="size-4 mt-1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down"><path d="m6 9 6 6 6-6"/></svg>
+                    </div>
+                    <div class="invisible group-hover/dropdown2:visible absolute bg-white flex flex-col  shadow-md top-full min-w-[160px] left-1/2 -translate-x-1/2 rounded-md overflow-hidden opacity-0 group-hover/dropdown2:opacity-100 duration-300 translate-y-4 group-hover/dropdown2:translate-y-0">
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Category</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Archive</a>
+                        <a href="#" class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Favorites</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Profile</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">About</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Blog Page</a>
+                        <a href="#"class="text-black hover:text-white hover:bg-primary px-4 py-2 transition-all duration-500">Search Result</a>
+                    </div>
+                </div>
+                <a href="#" class="font-semibold hover:text-primary transition-all">
+                    Elements
+                </a>
+                <a href="#" class="font-semibold hover:text-primary transition-all">
+                    Buy
+                </a>
+            </nav>
+            <div class="flex gap-4 items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <a href="#">
+                    <svg class="lg:hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    <img src="./assets/Breaking-Bad.jpg" alt="profile img" class="w-10 h-10 object-cover object-center rounded-full">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+         <section class="container rounded-xl flex flex-col lg:flex-row overflow-hidden max-h-[45rem] max-w-[75rem]">               <!--max-h-[40rem] max-w-[75rem] -->
+            <div class="bg-[url('./assets/menu1.jpg')] bg-cover bg-center lg:w-[55%] h-[45rem] lg:h-auto">
+            </div>
+            <div class="p-12 lg:p-24 bg-[#e4f1ff]  lg:w-[45%] h-full ">
+                <p class="flex gap-2 font-semibold">
+                    <svg class="text-primary" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                    85% would make this again
+                </p>
+                <h1 class="text-5xl font-bold mt-4 font-playfair">Mighty Super Cheesecake</h1>
+                <p class="mt-4">Look no further for a creamy and ultra smooth classic cheesecake recipe! no one can deny its simple decadence.</p>
+                <button class="mt-4 size-10 rounded-full flex justify-center items-center text-primary bg-white hover:bg-primary hover:text-white transition-all duration-300
+                 ml-auto">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+            </div>
+        </section>
+
+    <section class="container mt-12 max-w-[75rem]">
+            <h2 class="text-4xl font-playfair font-bold">Super delicious</h2>
+            <div class="flex flex-col lg:flex-row mt-6">
+                <div>
+                    <img src="./assets/delicious1.jpg" alt="">
+                    <div class="flex gap-2 mt-1">
+                        <svg class="text-primary fill-primary" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                        <svg class="text-primary fill-primary" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                        <svg class="text-primary fill-primary"xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                        <svg class="text-primary fill-primary"xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                        <svg class="text-primary fill-primary"xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                    </div>
+                    <div class="flex mt-1">
+                        <h2 class="text-xl  font-semibold">Spinach and Cheese Pasta</h2>
+                    </div>
+                </div>
+                <div></div>
+                <div></div>
+            </div>
+    </section>
+    </main>
+</body>
+</html>
